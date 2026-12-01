@@ -1,16 +1,16 @@
 {
- "startedAt": "2026-11-28T03:28:02.238Z",
+ "startedAt": "2026-12-01T10:07:41.700Z",
  "secUserAgentIssues": [],
  "secError": "SEC HTTP 403 https://www.sec.gov/files/company_tickers_exchange.json",
  "universeSource": "alpaca-assets",
- "universe": 5228,
- "alpacaRequests": 260,
- "fullFetches": 8,
- "monthlyFetched": 0,
- "asOf": "2026-11-27",
+ "universe": 5233,
+ "alpacaRequests": 1353,
+ "fullFetches": 115,
+ "monthlyFetched": 5277,
+ "asOf": "2026-11-30",
  "marketBrief": {
-  "state": "WAIT",
-  "sample": 3471,
+  "state": "LIMIT",
+  "sample": 3479,
   "missing": []
  },
  "secDataError": "SEC HTTP 403 https://data.sec.gov/submissions/CIK0000320193.json",
@@ -20,35 +20,33 @@
   "requests": 2
  },
  "finnhub": {
-  "needed": 5228,
-  "cached": 5227,
+  "needed": 5233,
+  "cached": 5231,
   "reportedCalendar": "ok",
-  "dueAfterEarnings": 191,
+  "dueAfterEarnings": 629,
   "attempted": 500,
-  "fetched": 499,
-  "withRevenue": 201,
-  "errors": [
-   "QCRH: Finnhub HTTP 500"
-  ],
-  "calls": 1500
+  "fetched": 500,
+  "withRevenue": 179,
+  "errors": [],
+  "calls": 1501
  },
  "secPublished": {
-  "companyFilesWritten": 5081,
-  "recentFilings": 1
+  "companyFilesWritten": 5087,
+  "recentFilings": 0
  },
- "withFeatures": 5223,
+ "withFeatures": 5228,
  "ranked": {
-  "mid": 2585,
-  "short": 3431
+  "mid": 2581,
+  "short": 3425
  },
  "surges": {
-  "detected": 41,
-  "shown": 41,
-  "newsRequests": 38
+  "detected": 88,
+  "shown": 60,
+  "newsRequests": 54
  },
  "earnings": {
   "status": "ok",
-  "count": 370
+  "count": 401
  },
  "edge": {
   "status": "ok",
@@ -56,33 +54,35 @@
   "errors": 0
  },
  "setups": {
-  "scanned": 5223,
-  "candidates": 1306,
+  "scanned": 5228,
+  "candidates": 1392,
   "newsRequests": 200,
   "byStage": {
-   "POST_BREAKOUT": 10,
-   "NEAR_PIVOT": 48
+   "POST_BREAKOUT": 9,
+   "NEAR_PIVOT": 39,
+   "BREAKOUT": 1
   },
   "byType": {
    "breakout": {
-    "POST_BREAKOUT": 10,
-    "NEAR_PIVOT": 48
+    "POST_BREAKOUT": 9,
+    "NEAR_PIVOT": 39,
+    "BREAKOUT": 1
    },
    "base": {
-    "IN_BASE": 487
+    "IN_BASE": 496
    },
    "pullback": {
-    "BOUNCE": 344,
-    "AT_SUPPORT": 186,
-    "APPROACHING": 3
+    "AT_SUPPORT": 372,
+    "BOUNCE": 182,
+    "APPROACHING": 6
    },
    "weekly_bottom": {
-    "TURNING": 69,
-    "AT_BOTTOM": 93
+    "TURNING": 63,
+    "AT_BOTTOM": 158
    },
    "monthly_bottom": {
-    "TURNING": 2,
-    "AT_BOTTOM": 64
+    "TURNING": 4,
+    "AT_BOTTOM": 62
    }
   }
  },
@@ -91,22 +91,22 @@
    "XLU"
   ],
   "watch": 2,
-  "ledger": 10
+  "ledger": 11
  },
  "sectors": {
   "groups": 37,
   "byPhase": {
-   "EARLY": 1,
+   "EARLY": 3,
    "BASING": 1,
-   "LEADING": 4,
-   "NEUTRAL": 15,
+   "LEADING": 5,
+   "NEUTRAL": 12,
    "DOWN": 16
   },
-  "grouped": 647
+  "grouped": 685
  },
  "filingEvents": {
-  "recorded": 1394,
-  "newToday": 3
+  "recorded": 1395,
+  "newToday": 1
  },
  "paper": {
   "signals": 6,
@@ -120,24 +120,24 @@
   "totalR": -2.212716536876978,
   "avgReturn": -0.11103460518553915,
   "avgVsSpy": -0.098676517442015,
-  "openR": 1.592688154969832,
+  "openR": 1.4717767545252483,
   "enough": false
  },
  "ledgerWritten": true,
  "earlyAlpha": {
-  "scanned": 5223,
-  "eligible": 1200,
+  "scanned": 5228,
+  "eligible": 1076,
   "candidates": 0,
-  "researchCandidates": 83,
+  "researchCandidates": 80,
   "filingRequests": 30,
   "filingFailures": 0,
   "filingMetadata": 30,
-  "unverifiedRisk": 1200,
+  "unverifiedRisk": 1076,
   "newsRequests": 80,
   "newsFailures": 0,
   "newsFailureCodes": {},
   "newsTruncated": 0,
   "newsBudget": 80
  },
- "seconds": 2114
+ "seconds": 2462
 }

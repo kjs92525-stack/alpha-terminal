@@ -25090,5 +25090,23 @@
    "improving": true
   },
   "recordedAt": "2026-11-28T04:02:38.918Z"
+ },
+ {
+  "id": "2026-11-27:SNEX",
+  "symbol": "SNEX",
+  "filed": "2026-11-27",
+  "recordedAsOf": "2026-11-30",
+  "close": 37.98,
+  "posIn52w": 0.04947014836516579,
+  "story": {
+   "known": true,
+   "filed": "2026-11-27",
+   "revYoY": 0.14473129320302913,
+   "prevYoY": 0.15401621646453512,
+   "revAccel": false,
+   "niImproved": false,
+   "improving": false
+  },
+  "recordedAt": "2026-12-01T10:48:05.368Z"
  }
 ]
