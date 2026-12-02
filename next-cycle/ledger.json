@@ -97,5 +97,14 @@
   "sector": "Utilities",
   "pts": 4,
   "close": 43.56
+ },
+ {
+  "id": "2026-11-30:XLI",
+  "week": "2026-11-30",
+  "recordedAsOf": "2026-12-01",
+  "etf": "XLI",
+  "sector": "Industrials",
+  "pts": 4,
+  "close": 170.02
  }
 ]

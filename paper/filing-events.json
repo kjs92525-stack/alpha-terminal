@@ -25108,5 +25108,113 @@
    "improving": false
   },
   "recordedAt": "2026-12-01T10:48:05.368Z"
+ },
+ {
+  "id": "2026-12-01:ASAN",
+  "symbol": "ASAN",
+  "filed": "2026-12-01",
+  "recordedAsOf": "2026-12-01",
+  "close": 9.63,
+  "posIn52w": 0.42929292929292945,
+  "story": {
+   "known": true,
+   "filed": "2026-12-01",
+   "revYoY": 0.09066670646112818,
+   "prevYoY": 0.09898139497095504,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-02T17:35:31.026Z"
+ },
+ {
+  "id": "2026-12-01:CRNC",
+  "symbol": "CRNC",
+  "filed": "2026-12-01",
+  "recordedAsOf": "2026-12-01",
+  "close": 7.16,
+  "posIn52w": 0.17635971997845992,
+  "story": {
+   "known": true,
+   "filed": "2026-12-01",
+   "revYoY": 0.03750061841389196,
+   "prevYoY": 0.1180988495404589,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-02T17:35:31.030Z"
+ },
+ {
+  "id": "2026-12-01:MDB",
+  "symbol": "MDB",
+  "filed": "2026-12-01",
+  "recordedAsOf": "2026-12-01",
+  "close": 336,
+  "posIn52w": 0.467407349856266,
+  "story": {
+   "known": true,
+   "filed": "2026-12-01",
+   "revYoY": 0.24413624506413245,
+   "prevYoY": 0.30498882316935005,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-02T17:35:31.037Z"
+ },
+ {
+  "id": "2026-12-01:MRVL",
+  "symbol": "MRVL",
+  "filed": "2026-12-01",
+  "recordedAsOf": "2026-12-01",
+  "close": 153.67,
+  "posIn52w": 0.3205202423681061,
+  "story": {
+   "known": true,
+   "filed": "2026-12-01",
+   "revYoY": 0.5209448059773438,
+   "prevYoY": 0.3654852699267235,
+   "revAccel": true,
+   "niImproved": false,
+   "improving": true
+  },
+  "recordedAt": "2026-12-02T17:35:31.038Z"
+ },
+ {
+  "id": "2026-12-01:NCNO",
+  "symbol": "NCNO",
+  "filed": "2026-12-01",
+  "recordedAsOf": "2026-12-01",
+  "close": 20.19,
+  "posIn52w": 0.46642335766423365,
+  "story": {
+   "known": true,
+   "filed": "2026-12-01",
+   "revYoY": 0.07485393952537733,
+   "prevYoY": 0.08188690656183861,
+   "revAccel": false,
+   "niImproved": false,
+   "improving": false
+  },
+  "recordedAt": "2026-12-02T17:35:31.039Z"
+ },
+ {
+  "id": "2026-12-01:VSTS",
+  "symbol": "VSTS",
+  "filed": "2026-12-01",
+  "recordedAsOf": "2026-12-01",
+  "close": 15.78,
+  "posIn52w": 0.9034482758620692,
+  "story": {
+   "known": true,
+   "filed": "2026-12-01",
+   "revYoY": -0.07049750635875007,
+   "prevYoY": -0.018011306042306385,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-02T17:35:31.048Z"
  }
 ]
