@@ -88,5 +88,20 @@
   "target": 32.81,
   "entryType": "limit",
   "recordedAt": "2026-11-14T02:00:20.275Z"
+ },
+ {
+  "id": "2026-12-03:APOG:early",
+  "symbol": "APOG",
+  "name": "Apogee Enterprises Inc",
+  "sector": "Industrials",
+  "mode": "early",
+  "type": "breakout",
+  "stage": "NEAR_PIVOT",
+  "signalDate": "2026-12-03",
+  "entry": 50.2,
+  "stop": 46.905,
+  "target": 70.51,
+  "entryType": "buy-stop",
+  "recordedAt": "2026-12-04T11:21:52.817Z"
  }
 ]
