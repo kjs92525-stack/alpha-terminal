@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-03",
+ "rulesVersion": 6,
+ "live": true,
+ "createdAt": "2026-12-04T11:24:20.701Z",
+ "market": "LIMIT",
+ "picks": [
+  {
+   "symbol": "CHEF",
+   "name": "CHEF",
+   "sector": null,
+   "cap": "미분류",
+   "mcap": null,
+   "source": "시세 보유 전 종목",
+   "listScore": 60,
+   "setup": "structure",
+   "label": "구조 전환(MSS)",
+   "quality": 72,
+   "reasons": [
+    "30거래일 안에 실적 발표 없음",
+    "6개월 수익률이 SPY보다 +40%p 강함",
+    "50일선이 200일선 위 정배열",
+    "최근 180일 증자 공시 없음"
+   ],
+   "warnings": [],
+   "thesis": "상승 추세의 조정 중 스윙 저점 $100.11 아래 손절 물량을 $100.05까지 쓸고(유동성 사냥) 되돌린 뒤, 오늘 직전 스윙 고점 $106.41를 장대 양봉(거래량 1.0배)으로 종가 돌파해 구조가 상승으로 바뀌었습니다. 다음 날 시가에 삽니다. 쓸고 간 저점 아래가 손절입니다. 손절은 $99.36(-7.1%), 목표는 위쪽 유동성(60일 고점) $118.51(+1.5R)에서 전량 정리합니다.",
+   "structure": {
+    "swingHigh": 106.41,
+    "swingLow": 100.11,
+    "sweepLow": 100.05,
+    "fvg": null,
+    "ob": {
+     "lo": 100.05,
+     "hi": 103.9
+    }
+   },
+   "ict": {
+    "swingHigh": 106.41,
+    "swingLow": 100.05,
+    "sweep": {
+     "level": 100.18,
+     "low": 100.05,
+     "sessionsAgo": 2
+    },
+    "fvg": null,
+    "buySideLiquidity": 118.51,
+    "rangePos": 0.49,
+    "mss": true,
+    "udRatio": 0.99,
+    "dryUp": 0.7
+   },
+   "plan": {
+    "entryType": "market",
+    "trigger": 106.97,
+    "stop": 99.36,
+    "target": 118.51,
+    "exitAt": 118.51,
+    "refClose": 106.97,
+    "validDays": 1,
+    "riskMult": 1,
+    "trailMa": "sma50",
+    "trailLabel": "50일선",
+    "stopPct": 0.0711,
+    "riskPct": 0.007
+   },
+   "snapshot": {
+    "close": 106.97,
+    "rsi": 55,
+    "atrPct": 0.032,
+    "relVol": 1,
+    "ext50": -0.005,
+    "rs126": 0.398
+   },
+   "earningsIn": null,
+   "dilution": {
+    "days": 180,
+    "count": 0,
+    "shelf": false,
+    "offering": false,
+    "likelyDebt": false,
+    "recent": []
+   }
+  },
+  {
+   "symbol": "IMAX",
+   "name": "IMAX Corporation",
+   "sector": "Communication Services",
+   "cap": "중형주",
+   "mcap": 2704160400,
+   "source": "시세 보유 전 종목",
+   "listScore": 60,
+   "setup": "structure",
+   "label": "구조 전환(MSS)",
+   "quality": 68,
+   "reasons": [
+    "30거래일 안에 실적 발표 없음",
+    "6개월 수익률이 SPY보다 +28%p 강함",
+    "50일선이 200일선 위 정배열",
+    "최근 180일 증자 공시 없음"
+   ],
+   "warnings": [],
+   "thesis": "상승 추세의 조정 중 스윙 저점 $45.75 아래 손절 물량을 $45.44까지 쓸고(유동성 사냥) 되돌린 뒤, 오늘 직전 스윙 고점 $47.8를 장대 양봉(거래량 1.2배)으로 종가 돌파해 구조가 상승으로 바뀌었습니다. 다음 날 시가에 삽니다. 쓸고 간 저점 아래가 손절입니다. 손절은 $45.13(-8.5%), 목표는 위쪽 유동성(60일 고점) $57.73(+2.0R)에서 전량 정리합니다.",
+   "structure": {
+    "swingHigh": 47.8,
+    "swingLow": 45.75,
+    "sweepLow": 45.44,
+    "fvg": null,
+    "ob": null
+   },
+   "ict": {
+    "swingHigh": 47.8,
+    "swingLow": 45.75,
+    "sweep": {
+     "level": 45.75,
+     "low": 45.44,
+     "sessionsAgo": 1
+    },
+    "fvg": null,
+    "buySideLiquidity": 57.73,
+    "rangePos": 0.31,
+    "mss": true,
+    "udRatio": 0.92,
+    "dryUp": 0.86
+   },
+   "plan": {
+    "entryType": "market",
+    "trigger": 49.31,
+    "stop": 45.13,
+    "target": 57.73,
+    "exitAt": 57.73,
+    "refClose": 49.31,
+    "validDays": 1,
+    "riskMult": 1,
+    "trailMa": "sma50",
+    "trailLabel": "50일선",
+    "stopPct": 0.0848,
+    "riskPct": 0.007
+   },
+   "snapshot": {
+    "close": 49.31,
+    "rsi": 55,
+    "atrPct": 0.031,
+    "relVol": 1.2,
+    "ext50": -0.021,
+    "rs126": 0.28
+   },
+   "earningsIn": null,
+   "dilution": {
+    "days": 180,
+    "count": 0,
+    "shelf": false,
+    "offering": false,
+    "likelyDebt": false,
+    "recent": []
+   }
+  }
+ ],
+ "passed": [
+  {
+   "symbol": "UVE",
+   "why": "2026-09-21 증자 공시(424B3), 매물 부담으로 제외"
+  },
+  {
+   "symbol": "JXN",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "HG",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "INSW",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "VOYA",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "SPNT",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "APA",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "LPG",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "VCTR",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "EOG",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "LTC",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "R",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "SAIC",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "COP",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "APLE",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "CNK",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "EXEL",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "PR",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "HST",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "RPRX",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "LTH",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "PAYC",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "DRH",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "OGE",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "AMGN",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "HAS",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "SPG",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "CBL",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "AWR",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "CON",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "LFST",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "DOCU",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "VRNS",
+   "why": "하루 변동폭 0.6%로 가격이 묶여 있음(인수합병 진행 등), 추세 매매 대상 아님"
+  },
+  {
+   "symbol": "ANDG",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "CBRL",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "CAH",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "CTAS",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "SIG",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "AFG",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "DSGX",
+   "why": "정해 둔 자리(구조 전환(MSS)) 중 어디에도 해당하지 않음"
+  }
+ ]
+}

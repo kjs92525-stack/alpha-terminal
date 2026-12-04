@@ -1,0 +1,359 @@
+{
+ "date": "2026-12-03",
+ "rulesVersion": 6,
+ "live": true,
+ "createdAt": "2026-12-04T11:24:20.496Z",
+ "market": "LIMIT",
+ "picks": [
+  {
+   "symbol": "CNK",
+   "name": "Cinemark Holdings Inc",
+   "sector": "Communication Services",
+   "cap": "중형주",
+   "mcap": 4445148500,
+   "source": "중장기 랭킹",
+   "listScore": 77.8,
+   "setup": "pullback",
+   "label": "추세 눌림목",
+   "quality": 75,
+   "reasons": [
+    "30거래일 안에 실적 발표 없음",
+    "6개월 수익률이 SPY보다 +27%p 강함",
+    "50일선이 200일선 위 정배열",
+    "상승일 거래량 평소의 1.5배",
+    "최근 180일 증자 공시 없음"
+   ],
+   "warnings": [],
+   "thesis": "상승 추세 속에서 20일 지수이평 아래로 눌렸고 RSI 46입니다. 오늘 고점 $38.48를 다시 넘어 반등이 확인되면 삽니다. 손절은 $36.25(-5.8%), +1R에 손절을 매수가로 올리고, $42.93(+2R)를 넘으면 그때부터 50일선 종가 이탈까지 전량 보유합니다(중간 익절 없음).",
+   "ict": {
+    "swingHigh": 40.07,
+    "swingLow": 36.95,
+    "sweep": {
+     "level": 36.95,
+     "low": 36.63,
+     "sessionsAgo": 0
+    },
+    "fvg": null,
+    "buySideLiquidity": 41.57,
+    "rangePos": 0.59,
+    "mss": false,
+    "udRatio": 0.79,
+    "dryUp": 1.04
+   },
+   "plan": {
+    "entryType": "buy-stop",
+    "trigger": 38.48,
+    "stop": 36.25,
+    "target": 42.93,
+    "refClose": 38.35,
+    "validDays": 5,
+    "riskMult": 1,
+    "trailMa": "sma50",
+    "trailLabel": "50일선",
+    "stopPct": 0.057800000000000004,
+    "riskPct": 0.007
+   },
+   "snapshot": {
+    "close": 38.35,
+    "rsi": 46,
+    "atrPct": 0.032,
+    "relVol": 1.5,
+    "ext50": -0.008,
+    "rs126": 0.269
+   },
+   "earningsIn": null,
+   "dilution": {
+    "days": 180,
+    "count": 0,
+    "shelf": false,
+    "offering": false,
+    "likelyDebt": false,
+    "recent": []
+   }
+  },
+  {
+   "symbol": "VEEV",
+   "name": "Veeva Systems Inc.",
+   "sector": "Health Care",
+   "cap": "대형주",
+   "mcap": 43307686800,
+   "source": "단기 랭킹",
+   "listScore": 76.9,
+   "setup": "pullback",
+   "label": "추세 눌림목",
+   "quality": 74,
+   "reasons": [
+    "30거래일 안에 실적 발표 없음",
+    "6개월 수익률이 SPY보다 +52%p 강함",
+    "50일선이 200일선 위 정배열",
+    "최근 180일 증자 공시 없음"
+   ],
+   "warnings": [],
+   "thesis": "상승 추세 속에서 20일 지수이평 아래로 눌렸고 RSI 36입니다. 오늘 고점 $270.23를 다시 넘어 반등이 확인되면 삽니다. 손절은 $258.54(-4.3%), +1R에 손절을 매수가로 올리고, $293.61(+2R)를 넘으면 그때부터 50일선 종가 이탈까지 전량 보유합니다(중간 익절 없음).",
+   "ict": {
+    "swingHigh": 276.83,
+    "swingLow": 262.87,
+    "sweep": null,
+    "fvg": null,
+    "buySideLiquidity": 325.99,
+    "rangePos": 0.14,
+    "mss": false,
+    "udRatio": 0.91,
+    "dryUp": 1.05
+   },
+   "plan": {
+    "entryType": "buy-stop",
+    "trigger": 270.23,
+    "stop": 258.54,
+    "target": 293.61,
+    "refClose": 267.48,
+    "validDays": 5,
+    "riskMult": 1,
+    "trailMa": "sma50",
+    "trailLabel": "50일선",
+    "stopPct": 0.0433,
+    "riskPct": 0.007
+   },
+   "snapshot": {
+    "close": 267.48,
+    "rsi": 36,
+    "atrPct": 0.036,
+    "relVol": 1.3,
+    "ext50": -0.089,
+    "rs126": 0.516
+   },
+   "earningsIn": null,
+   "dilution": {
+    "days": 180,
+    "count": 0,
+    "shelf": false,
+    "offering": false,
+    "likelyDebt": false,
+    "recent": []
+   }
+  },
+  {
+   "symbol": "RGA",
+   "name": "Reinsurance Group of America, Incorporated",
+   "sector": "Financials",
+   "cap": "대형주",
+   "mcap": 17507583000,
+   "source": "단기 랭킹",
+   "listScore": 76.8,
+   "setup": "pullback",
+   "label": "추세 눌림목",
+   "quality": 74,
+   "reasons": [
+    "30거래일 안에 실적 발표 없음",
+    "6개월 수익률이 SPY보다 +38%p 강함",
+    "50일선이 200일선 위 정배열",
+    "최근 180일 증자 공시 없음"
+   ],
+   "warnings": [],
+   "thesis": "상승 추세 속에서 20일 지수이평 아래로 눌렸고 RSI 49입니다. 오늘 고점 $270.96를 다시 넘어 반등이 확인되면 삽니다. 손절은 $264.78(-2.3%), +1R에 손절을 매수가로 올리고, $283.32(+2R)를 넘으면 그때부터 50일선 종가 이탈까지 전량 보유합니다(중간 익절 없음).",
+   "ict": {
+    "swingHigh": 280.87,
+    "swingLow": 264.16,
+    "sweep": null,
+    "fvg": null,
+    "buySideLiquidity": 280.87,
+    "rangePos": 0.68,
+    "mss": false,
+    "udRatio": 1.49,
+    "dryUp": 0.99
+   },
+   "plan": {
+    "entryType": "buy-stop",
+    "trigger": 270.96,
+    "stop": 264.78,
+    "target": 283.32,
+    "refClose": 268.11,
+    "validDays": 5,
+    "riskMult": 1,
+    "trailMa": "sma50",
+    "trailLabel": "50일선",
+    "stopPct": 0.022799999999999997,
+    "riskPct": 0.007
+   },
+   "snapshot": {
+    "close": 268.11,
+    "rsi": 49,
+    "atrPct": 0.019,
+    "relVol": 1.3,
+    "ext50": 0.019,
+    "rs126": 0.383
+   },
+   "earningsIn": null,
+   "dilution": {
+    "days": 180,
+    "count": 0,
+    "shelf": false,
+    "offering": false,
+    "likelyDebt": false,
+    "recent": []
+   }
+  }
+ ],
+ "passed": [
+  {
+   "symbol": "UVE",
+   "why": "2026-09-21 증자 공시(424B3), 매물 부담으로 제외"
+  },
+  {
+   "symbol": "JXN",
+   "why": "11-20 손절 뒤 10거래일 쉬는 중"
+  },
+  {
+   "symbol": "INSW",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "APA",
+   "why": "이미 보유·주문 중"
+  },
+  {
+   "symbol": "LPG",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "VCTR",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "R",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "SAIC",
+   "why": "11-23 손절 뒤 10거래일 쉬는 중"
+  },
+  {
+   "symbol": "APLE",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "EXEL",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "HST",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "RPRX",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "LTH",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "PAYC",
+   "why": "이미 보유·주문 중"
+  },
+  {
+   "symbol": "DRH",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "OGE",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "AMGN",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "HAS",
+   "why": "이미 보유·주문 중"
+  },
+  {
+   "symbol": "SPG",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "AWR",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "CON",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "LFST",
+   "why": "손절폭 15.1% 과다"
+  },
+  {
+   "symbol": "VRNS",
+   "why": "하루 변동폭 0.6%로 가격이 묶여 있음(인수합병 진행 등), 추세 매매 대상 아님"
+  },
+  {
+   "symbol": "ANDG",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "CBRL",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "CAH",
+   "why": "최근 5거래일에 대량 하락일(-5.5%, 거래량 2.3배) — 눌림이 아니라 매도 압력"
+  },
+  {
+   "symbol": "SIG",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "DSGX",
+   "why": "최근 5거래일에 대량 하락일(-7.3%, 거래량 3.9배) — 눌림이 아니라 매도 압력"
+  },
+  {
+   "symbol": "NCNO",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "ABBV",
+   "why": "이미 보유·주문 중"
+  },
+  {
+   "symbol": "WST",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "AEO",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "GDYN",
+   "why": "50일선 대비 +37% 과도한 이격"
+  },
+  {
+   "symbol": "GO",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "TBI",
+   "why": "하루 거래대금 $4.5M, 기준 미달"
+  },
+  {
+   "symbol": "PRCH",
+   "why": "2026-10-30 증자 공시(424B5), 매물 부담으로 제외"
+  },
+  {
+   "symbol": "DAL",
+   "why": "2026-11-05 증자 공시(424B5), 매물 부담으로 제외"
+  },
+  {
+   "symbol": "GNK",
+   "why": "추세 눌림목 54점 (기준 55)"
+  },
+  {
+   "symbol": "EVER",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  },
+  {
+   "symbol": "RYZ",
+   "why": "정해 둔 자리(신고가 돌파·수축 후 돌파 대기·추세 눌림목·과매도 반등) 중 어디에도 해당하지 않음"
+  }
+ ]
+}
