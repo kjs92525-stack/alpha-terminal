@@ -25720,5 +25720,293 @@
    "improving": false
   },
   "recordedAt": "2026-12-05T03:30:30.141Z"
+ },
+ {
+  "id": "2026-12-04:AEO",
+  "symbol": "AEO",
+  "filed": "2026-12-04",
+  "recordedAsOf": "2026-12-07",
+  "close": 20.07,
+  "posIn52w": 0.4420975965040058,
+  "story": {
+   "known": true,
+   "filed": "2026-12-04",
+   "revYoY": 0.05021277595011675,
+   "prevYoY": 0.07532975610668102,
+   "revAccel": false,
+   "niImproved": false,
+   "improving": false
+  },
+  "recordedAt": "2026-12-08T07:55:20.256Z"
+ },
+ {
+  "id": "2026-12-04:ANF",
+  "symbol": "ANF",
+  "filed": "2026-12-04",
+  "recordedAsOf": "2026-12-07",
+  "close": 180.21,
+  "posIn52w": 0.8928109854604201,
+  "story": {
+   "known": true,
+   "filed": "2026-12-04",
+   "revYoY": 0.11221127226547889,
+   "prevYoY": 0.04809773614880508,
+   "revAccel": true,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-08T07:55:20.257Z"
+ },
+ {
+  "id": "2026-12-03:CRM",
+  "symbol": "CRM",
+  "filed": "2026-12-03",
+  "recordedAsOf": "2026-12-07",
+  "close": 180.21,
+  "posIn52w": 0.28051585345818963,
+  "story": {
+   "known": true,
+   "filed": "2026-12-03",
+   "revYoY": 0.13363875621405596,
+   "prevYoY": 0.1083431027745212,
+   "revAccel": true,
+   "niImproved": false,
+   "improving": true
+  },
+  "recordedAt": "2026-12-08T07:55:20.266Z"
+ },
+ {
+  "id": "2026-12-03:CXM",
+  "symbol": "CXM",
+  "filed": "2026-12-03",
+  "recordedAsOf": "2026-12-07",
+  "close": 6.5,
+  "posIn52w": 0.5014044943820224,
+  "story": {
+   "known": true,
+   "filed": "2026-12-03",
+   "revYoY": -0.016086329358920515,
+   "prevYoY": 0.008031503489907665,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-08T07:55:20.267Z"
+ },
+ {
+  "id": "2026-12-03:DKS",
+  "symbol": "DKS",
+  "filed": "2026-12-03",
+  "recordedAsOf": "2026-12-07",
+  "close": 138.81,
+  "posIn52w": 0.15909460999837163,
+  "story": {
+   "known": true,
+   "filed": "2026-12-03",
+   "revYoY": 0.23170290754826217,
+   "prevYoY": 0.5320505367167807,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-08T07:55:20.269Z"
+ },
+ {
+  "id": "2026-12-04:DOCU",
+  "symbol": "DOCU",
+  "filed": "2026-12-04",
+  "recordedAsOf": "2026-12-07",
+  "close": 87.96,
+  "posIn52w": 0.8988341481760058,
+  "story": {
+   "known": true,
+   "filed": "2026-12-04",
+   "revYoY": 0.09599315696217992,
+   "prevYoY": 0.09381291872960995,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-08T07:55:20.269Z"
+ },
+ {
+  "id": "2026-12-03:FIVE",
+  "symbol": "FIVE",
+  "filed": "2026-12-03",
+  "recordedAsOf": "2026-12-07",
+  "close": 192.53,
+  "posIn52w": 0.25894572838223845,
+  "story": {
+   "known": true,
+   "filed": "2026-12-03",
+   "revYoY": 0.2535758210832588,
+   "prevYoY": 0.2285111608642767,
+   "revAccel": true,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-08T07:55:20.271Z"
+ },
+ {
+  "id": "2026-12-04:GWRE",
+  "symbol": "GWRE",
+  "filed": "2026-12-04",
+  "recordedAsOf": "2026-12-07",
+  "close": 140.22,
+  "posIn52w": 0.3357288246038232,
+  "story": {
+   "known": true,
+   "filed": "2026-12-04",
+   "revYoY": 0.14649514939619235,
+   "prevYoY": 0.15289284011554538,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-08T07:55:20.273Z"
+ },
+ {
+  "id": "2026-12-04:HPQ",
+  "symbol": "HPQ",
+  "filed": "2026-12-04",
+  "recordedAsOf": "2026-12-07",
+  "close": 31.23,
+  "posIn52w": 0.7413926999741134,
+  "story": {
+   "known": true,
+   "filed": "2026-12-04",
+   "revYoY": 0.09324407404877388,
+   "prevYoY": 0.1252512202124605,
+   "revAccel": false,
+   "niImproved": false,
+   "improving": false
+  },
+  "recordedAt": "2026-12-08T07:55:20.273Z"
+ },
+ {
+  "id": "2026-12-03:KSS",
+  "symbol": "KSS",
+  "filed": "2026-12-03",
+  "recordedAsOf": "2026-12-07",
+  "close": 25.21,
+  "posIn52w": 0.7966970387243735,
+  "story": {
+   "known": true,
+   "filed": "2026-12-03",
+   "revYoY": 0.017622377622377616,
+   "prevYoY": -0.008742244782853903,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-08T07:55:20.275Z"
+ },
+ {
+  "id": "2026-12-04:OOMA",
+  "symbol": "OOMA",
+  "filed": "2026-12-04",
+  "recordedAsOf": "2026-12-07",
+  "close": 20.91,
+  "posIn52w": 0.6634799235181644,
+  "story": {
+   "known": true,
+   "filed": "2026-12-04",
+   "revYoY": 0.27349353049907577,
+   "prevYoY": 0.254113676089446,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-08T07:55:20.280Z"
+ },
+ {
+  "id": "2026-12-04:PVH",
+  "symbol": "PVH",
+  "filed": "2026-12-04",
+  "recordedAsOf": "2026-12-07",
+  "close": 95.51,
+  "posIn52w": 0.87503039144177,
+  "story": {
+   "known": true,
+   "filed": "2026-12-04",
+   "revYoY": -0.00950180883058016,
+   "prevYoY": -0.03239202657807305,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-08T07:55:20.282Z"
+ },
+ {
+  "id": "2026-12-04:REX",
+  "symbol": "REX",
+  "filed": "2026-12-04",
+  "recordedAsOf": "2026-12-07",
+  "close": 33.72,
+  "posIn52w": 0.11131272087204001,
+  "story": {
+   "known": true,
+   "filed": "2026-12-04",
+   "revYoY": 0.07062775800711751,
+   "prevYoY": 0.0626249503351981,
+   "revAccel": false,
+   "niImproved": false,
+   "improving": false
+  },
+  "recordedAt": "2026-12-08T07:55:20.283Z"
+ },
+ {
+  "id": "2026-12-04:S",
+  "symbol": "S",
+  "filed": "2026-12-04",
+  "recordedAsOf": "2026-12-07",
+  "close": 32.22,
+  "posIn52w": 0.9379595588235293,
+  "story": {
+   "known": true,
+   "filed": "2026-12-04",
+   "revYoY": 0.2153735038410587,
+   "prevYoY": 0.205621368964791,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-08T07:55:20.283Z"
+ },
+ {
+  "id": "2026-12-04:SNOW",
+  "symbol": "SNOW",
+  "filed": "2026-12-04",
+  "recordedAsOf": "2026-12-07",
+  "close": 282.53,
+  "posIn52w": 0.6168031247652669,
+  "story": {
+   "known": true,
+   "filed": "2026-12-04",
+   "revYoY": 0.43075449188686044,
+   "prevYoY": 0.3509474929015546,
+   "revAccel": true,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-08T07:55:20.285Z"
+ },
+ {
+  "id": "2026-12-03:TLYS",
+  "symbol": "TLYS",
+  "filed": "2026-12-03",
+  "recordedAsOf": "2026-12-07",
+  "close": 2.61,
+  "posIn52w": 0.2631578947368421,
+  "story": {
+   "known": true,
+   "filed": "2026-12-03",
+   "revYoY": 0.08792366051279843,
+   "prevYoY": 0.08100174538530713,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-08T07:55:20.286Z"
  }
 ]

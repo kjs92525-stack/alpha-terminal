@@ -1,0 +1,1054 @@
+{
+ "asOf": "2026-12-07",
+ "model": "xs-v1-prior",
+ "createdAt": "2026-12-08T07:55:20.697Z",
+ "rule": "신호일 종가 후 생성 → 다음 거래일 시가 진입 가정, h거래일 후 종가 청산, 같은 기간 SPY와 비교. 수수료·슬리피지 미반영.",
+ "mid": [
+  {
+   "rank": 6,
+   "symbol": "HG",
+   "name": "Hamilton Insurance Group, Ltd.",
+   "sector": "Financials",
+   "score": 83.6,
+   "factors": {
+    "momentum": 85,
+    "quality": 78,
+    "value": 84,
+    "lowrisk": 92,
+    "trend": 78
+   },
+   "signalClose": 37.31
+  },
+  {
+   "rank": 10,
+   "symbol": "SPNT",
+   "name": "SiriusPoint Ltd.",
+   "sector": "Financials",
+   "score": 81.9,
+   "factors": {
+    "momentum": 80,
+    "quality": null,
+    "value": 79,
+    "lowrisk": 92,
+    "trend": 78
+   },
+   "signalClose": 26.71
+  },
+  {
+   "rank": 11,
+   "symbol": "INSW",
+   "name": "International Seaways, Inc.",
+   "sector": "Energy",
+   "score": 81.5,
+   "factors": {
+    "momentum": 84,
+    "quality": 94,
+    "value": 72,
+    "lowrisk": 61,
+    "trend": 92
+   },
+   "signalClose": 108.65
+  },
+  {
+   "rank": 12,
+   "symbol": "JXN",
+   "name": "Jackson Financial Inc.",
+   "sector": "Financials",
+   "score": 81.3,
+   "factors": {
+    "momentum": 75,
+    "quality": null,
+    "value": 95,
+    "lowrisk": 82,
+    "trend": 72
+   },
+   "signalClose": 122.1
+  },
+  {
+   "rank": 15,
+   "symbol": "LTC",
+   "name": "LTC Properties, Inc.",
+   "sector": "Real Estate",
+   "score": 80.8,
+   "factors": {
+    "momentum": 84,
+    "quality": 92,
+    "value": 56,
+    "lowrisk": 91,
+    "trend": 77
+   },
+   "signalClose": 43.57
+  },
+  {
+   "rank": 21,
+   "symbol": "PRU",
+   "name": "Prudential Financial Inc",
+   "sector": "Financials",
+   "score": 79.8,
+   "factors": {
+    "momentum": 74,
+    "quality": null,
+    "value": 90,
+    "lowrisk": 81,
+    "trend": 75
+   },
+   "signalClose": 117.89
+  },
+  {
+   "rank": 22,
+   "symbol": "RGA",
+   "name": "Reinsurance Group of America, Incorporated",
+   "sector": "Financials",
+   "score": 79.8,
+   "factors": {
+    "momentum": 87,
+    "quality": 56,
+    "value": 84,
+    "lowrisk": 96,
+    "trend": 85
+   },
+   "signalClose": 269.74
+  },
+  {
+   "rank": 23,
+   "symbol": "THG",
+   "name": "The Hanover Insurance Group, Inc.",
+   "sector": "Financials",
+   "score": 79.8,
+   "factors": {
+    "momentum": 87,
+    "quality": 62,
+    "value": 78,
+    "lowrisk": 95,
+    "trend": 84
+   },
+   "signalClose": 242.06
+  },
+  {
+   "rank": 30,
+   "symbol": "LPG",
+   "name": "Dorian LPG Ltd.",
+   "sector": "Energy",
+   "score": 79.1,
+   "factors": {
+    "momentum": 74,
+    "quality": 95,
+    "value": 76,
+    "lowrisk": 63,
+    "trend": 86
+   },
+   "signalClose": 48.49
+  },
+  {
+   "rank": 31,
+   "symbol": "APA",
+   "name": "APA Corporation",
+   "sector": "Energy",
+   "score": 79,
+   "factors": {
+    "momentum": 77,
+    "quality": null,
+    "value": 95,
+    "lowrisk": 58,
+    "trend": 83
+   },
+   "signalClose": 44.37
+  },
+  {
+   "rank": 40,
+   "symbol": "APLE",
+   "name": "Apple Hospitality REIT Inc",
+   "sector": "Real Estate",
+   "score": 78.2,
+   "factors": {
+    "momentum": 89,
+    "quality": 73,
+    "value": 50,
+    "lowrisk": 93,
+    "trend": 92
+   },
+   "signalClose": 20.18
+  },
+  {
+   "rank": 45,
+   "symbol": "CNK",
+   "name": "Cinemark Holdings Inc",
+   "sector": "Communication Services",
+   "score": 78.1,
+   "factors": {
+    "momentum": 86,
+    "quality": 67,
+    "value": 74,
+    "lowrisk": 82,
+    "trend": 85
+   },
+   "signalClose": 37.68
+  },
+  {
+   "rank": 46,
+   "symbol": "EOG",
+   "name": "EOG Resources, Inc.",
+   "sector": "Energy",
+   "score": 77.9,
+   "factors": {
+    "momentum": 71,
+    "quality": 88,
+    "value": 74,
+    "lowrisk": 83,
+    "trend": 72
+   },
+   "signalClose": 149.61
+  },
+  {
+   "rank": 49,
+   "symbol": "SAIC",
+   "name": "Science Applications International Corp",
+   "sector": "Industrials",
+   "score": 77.8,
+   "factors": {
+    "momentum": 87,
+    "quality": null,
+    "value": 67,
+    "lowrisk": 63,
+    "trend": 95
+   },
+   "signalClose": 167
+  },
+  {
+   "rank": 54,
+   "symbol": "OGE",
+   "name": "OGE Energy Corp.",
+   "sector": "Utilities",
+   "score": 77.4,
+   "factors": {
+    "momentum": 78,
+    "quality": 82,
+    "value": 59,
+    "lowrisk": 98,
+    "trend": 69
+   },
+   "signalClose": 52.04
+  },
+  {
+   "rank": 57,
+   "symbol": "EXEL",
+   "name": "Exelixis Inc",
+   "sector": "Health Care",
+   "score": 77.2,
+   "factors": {
+    "momentum": 88,
+    "quality": 78,
+    "value": 45,
+    "lowrisk": 86,
+    "trend": 92
+   },
+   "signalClose": 69.42
+  },
+  {
+   "rank": 62,
+   "symbol": "COP",
+   "name": "ConocoPhillips",
+   "sector": "Energy",
+   "score": 77,
+   "factors": {
+    "momentum": 78,
+    "quality": null,
+    "value": 78,
+    "lowrisk": 72,
+    "trend": 78
+   },
+   "signalClose": 136.01
+  },
+  {
+   "rank": 63,
+   "symbol": "R",
+   "name": "Ryder System, Inc.",
+   "sector": "Other",
+   "score": 77,
+   "factors": {
+    "momentum": 77,
+    "quality": null,
+    "value": 76,
+    "lowrisk": 77,
+    "trend": 81
+   },
+   "signalClose": 295.84
+  },
+  {
+   "rank": 68,
+   "symbol": "LTH",
+   "name": "Life Time Group Holdings, Inc.",
+   "sector": "Consumer Discretionary",
+   "score": 76.8,
+   "factors": {
+    "momentum": 94,
+    "quality": 71,
+    "value": 49,
+    "lowrisk": 79,
+    "trend": 92
+   },
+   "signalClose": 49.44
+  },
+  {
+   "rank": 74,
+   "symbol": "HST",
+   "name": "Host Hotels & Resorts, Inc.",
+   "sector": "Real Estate",
+   "score": 76.6,
+   "factors": {
+    "momentum": 82,
+    "quality": 76,
+    "value": 58,
+    "lowrisk": 88,
+    "trend": 82
+   },
+   "signalClose": 25.85
+  },
+  {
+   "rank": 75,
+   "symbol": "RPRX",
+   "name": "Royalty Pharma PLC",
+   "sector": "Health Care",
+   "score": 76.6,
+   "factors": {
+    "momentum": 90,
+    "quality": 81,
+    "value": 33,
+    "lowrisk": 93,
+    "trend": 89
+   },
+   "signalClose": 71.68
+  },
+  {
+   "rank": 77,
+   "symbol": "PSX",
+   "name": "Phillips 66",
+   "sector": "Energy",
+   "score": 76.5,
+   "factors": {
+    "momentum": 82,
+    "quality": 58,
+    "value": 87,
+    "lowrisk": 71,
+    "trend": 90
+   },
+   "signalClose": 250.15
+  },
+  {
+   "rank": 78,
+   "symbol": "THC",
+   "name": "Tenet Healthcare Corp",
+   "sector": "Health Care",
+   "score": 76.5,
+   "factors": {
+    "momentum": 88,
+    "quality": 61,
+    "value": 86,
+    "lowrisk": 59,
+    "trend": 90
+   },
+   "signalClose": 281.17
+  },
+  {
+   "rank": 80,
+   "symbol": "PAYC",
+   "name": "Paycom Software, Inc.",
+   "sector": "Industrials",
+   "score": 76.4,
+   "factors": {
+    "momentum": 91,
+    "quality": 85,
+    "value": 45,
+    "lowrisk": 61,
+    "trend": 97
+   },
+   "signalClose": 258.6
+  },
+  {
+   "rank": 90,
+   "symbol": "AMGN",
+   "name": "Amgen Inc",
+   "sector": "Health Care",
+   "score": 75.9,
+   "factors": {
+    "momentum": 89,
+    "quality": 83,
+    "value": 36,
+    "lowrisk": 82,
+    "trend": 89
+   },
+   "signalClose": 481.26
+  },
+  {
+   "rank": 91,
+   "symbol": "AWK",
+   "name": "American Water Works Company, Inc.",
+   "sector": "Utilities",
+   "score": 75.9,
+   "factors": {
+    "momentum": 84,
+    "quality": null,
+    "value": 52,
+    "lowrisk": 91,
+    "trend": 79
+   },
+   "signalClose": 159
+  },
+  {
+   "rank": 97,
+   "symbol": "HAS",
+   "name": "Hasbro, Inc.",
+   "sector": "Consumer Discretionary",
+   "score": 75.6,
+   "factors": {
+    "momentum": 87,
+    "quality": 77,
+    "value": 56,
+    "lowrisk": 68,
+    "trend": 88
+   },
+   "signalClose": 114.04
+  },
+  {
+   "rank": 101,
+   "symbol": "AWR",
+   "name": "American States Water Company",
+   "sector": "Utilities",
+   "score": 75.5,
+   "factors": {
+    "momentum": 81,
+    "quality": 82,
+    "value": 43,
+    "lowrisk": 98,
+    "trend": 73
+   },
+   "signalClose": 90.14
+  },
+  {
+   "rank": 106,
+   "symbol": "SPG",
+   "name": "Simon Property Group Inc",
+   "sector": "Real Estate",
+   "score": 75.5,
+   "factors": {
+    "momentum": 80,
+    "quality": 87,
+    "value": 44,
+    "lowrisk": 93,
+    "trend": 72
+   },
+   "signalClose": 230.74
+  },
+  {
+   "rank": 110,
+   "symbol": "EVRG",
+   "name": "Evergy, Inc.",
+   "sector": "Utilities",
+   "score": 75.3,
+   "factors": {
+    "momentum": 76,
+    "quality": 79,
+    "value": 58,
+    "lowrisk": 98,
+    "trend": 65
+   },
+   "signalClose": 87.11
+  }
+ ],
+ "short": [
+  {
+   "rank": 1,
+   "symbol": "VIA",
+   "name": "Via Transportation, Inc.",
+   "sector": "Information Technology",
+   "score": 85.8,
+   "factors": {
+    "trend": 99,
+    "pullback": 88,
+    "flow": 86,
+    "breakout": 59
+   },
+   "signalClose": 41.52
+  },
+  {
+   "rank": 2,
+   "symbol": "ETON",
+   "name": "Eton Pharmaceuticals Inc",
+   "sector": "Health Care",
+   "score": 82.7,
+   "factors": {
+    "trend": 96,
+    "pullback": 75,
+    "flow": 95,
+    "breakout": 57
+   },
+   "signalClose": 61.54
+  },
+  {
+   "rank": 4,
+   "symbol": "VSXY",
+   "name": "Victoria's Secret & Co.",
+   "sector": "Consumer Discretionary",
+   "score": 80.9,
+   "factors": {
+    "trend": 80,
+    "pullback": 97,
+    "flow": 99,
+    "breakout": 44
+   },
+   "signalClose": 80.06
+  },
+  {
+   "rank": 5,
+   "symbol": "SIG",
+   "name": "Signet Jewelers Limited",
+   "sector": "Consumer Discretionary",
+   "score": 80,
+   "factors": {
+    "trend": 82,
+    "pullback": 86,
+    "flow": 97,
+    "breakout": 51
+   },
+   "signalClose": 101.86
+  },
+  {
+   "rank": 6,
+   "symbol": "ANDG",
+   "name": "Andersen Group Inc",
+   "sector": "Industrials",
+   "score": 79.5,
+   "factors": {
+    "trend": 94,
+    "pullback": 79,
+    "flow": 83,
+    "breakout": 52
+   },
+   "signalClose": 54.75
+  },
+  {
+   "rank": 9,
+   "symbol": "RBRK",
+   "name": "Rubrik, Inc.",
+   "sector": "Information Technology",
+   "score": 79.4,
+   "factors": {
+    "trend": 93,
+    "pullback": 68,
+    "flow": 98,
+    "breakout": 51
+   },
+   "signalClose": 110.47
+  },
+  {
+   "rank": 10,
+   "symbol": "ASO",
+   "name": "Academy Sports and Outdoors, Inc.",
+   "sector": "Consumer Discretionary",
+   "score": 78.9,
+   "factors": {
+    "trend": 84,
+    "pullback": 92,
+    "flow": 75,
+    "breakout": 56
+   },
+   "signalClose": 62.03
+  },
+  {
+   "rank": 11,
+   "symbol": "HOG",
+   "name": "Harley-Davidson, Inc.",
+   "sector": "Consumer Discretionary",
+   "score": 78.7,
+   "factors": {
+    "trend": 89,
+    "pullback": 74,
+    "flow": 81,
+    "breakout": 64
+   },
+   "signalClose": 32.06
+  },
+  {
+   "rank": 16,
+   "symbol": "CAH",
+   "name": "Cardinal Health, Inc.",
+   "sector": "Health Care",
+   "score": 77.4,
+   "factors": {
+    "trend": 85,
+    "pullback": 64,
+    "flow": 89,
+    "breakout": 68
+   },
+   "signalClose": 268.01
+  },
+  {
+   "rank": 21,
+   "symbol": "AEO",
+   "name": "American Eagle Outfitters, Inc.",
+   "sector": "Consumer Discretionary",
+   "score": 76.5,
+   "factors": {
+    "trend": 78,
+    "pullback": 84,
+    "flow": 94,
+    "breakout": 46
+   },
+   "signalClose": 20.07
+  },
+  {
+   "rank": 28,
+   "symbol": "NCNO",
+   "name": "nCino, Inc.",
+   "sector": "Information Technology",
+   "score": 76.1,
+   "factors": {
+    "trend": 85,
+    "pullback": 72,
+    "flow": 93,
+    "breakout": 50
+   },
+   "signalClose": 20.32
+  },
+  {
+   "rank": 32,
+   "symbol": "GMAB",
+   "name": "Genmab A/S",
+   "sector": "Health Care",
+   "score": 75.7,
+   "factors": {
+    "trend": 99,
+    "pullback": 44,
+    "flow": 84,
+    "breakout": 66
+   },
+   "signalClose": 56.25
+  },
+  {
+   "rank": 34,
+   "symbol": "QTWO",
+   "name": "Q2 Holdings Inc",
+   "sector": "Information Technology",
+   "score": 75.6,
+   "factors": {
+    "trend": 90,
+    "pullback": 76,
+    "flow": 66,
+    "breakout": 59
+   },
+   "signalClose": 65.49
+  },
+  {
+   "rank": 35,
+   "symbol": "ACIW",
+   "name": "ACI Worldwide, Inc.",
+   "sector": "Information Technology",
+   "score": 75.5,
+   "factors": {
+    "trend": 70,
+    "pullback": 91,
+    "flow": 95,
+    "breakout": 48
+   },
+   "signalClose": 47.05
+  },
+  {
+   "rank": 38,
+   "symbol": "KYMR",
+   "name": "Kymera Therapeutics, Inc.",
+   "sector": "Health Care",
+   "score": 75.3,
+   "factors": {
+    "trend": 98,
+    "pullback": 42,
+    "flow": 89,
+    "breakout": 64
+   },
+   "signalClose": 165.16
+  },
+  {
+   "rank": 39,
+   "symbol": "CTAS",
+   "name": "Cintas Corporation",
+   "sector": "Industrials",
+   "score": 75.1,
+   "factors": {
+    "trend": 83,
+    "pullback": 58,
+    "flow": 89,
+    "breakout": 69
+   },
+   "signalClose": 220.14
+  },
+  {
+   "rank": 40,
+   "symbol": "FRHC",
+   "name": "Freedom Holding Corp",
+   "sector": "Financials",
+   "score": 75.1,
+   "factors": {
+    "trend": 62,
+    "pullback": 96,
+    "flow": 99,
+    "breakout": 48
+   },
+   "signalClose": 143.02
+  },
+  {
+   "rank": 45,
+   "symbol": "IBTA",
+   "name": "Ibotta, Inc.",
+   "sector": "Communication Services",
+   "score": 74.6,
+   "factors": {
+    "trend": 98,
+    "pullback": 44,
+    "flow": 88,
+    "breakout": 59
+   },
+   "signalClose": 57.03
+  },
+  {
+   "rank": 57,
+   "symbol": "CUBI",
+   "name": "Customers Bancorp, Inc.",
+   "sector": "Financials",
+   "score": 73.6,
+   "factors": {
+    "trend": 58,
+    "pullback": 93,
+    "flow": 97,
+    "breakout": 53
+   },
+   "signalClose": 72.38
+  },
+  {
+   "rank": 60,
+   "symbol": "ICUI",
+   "name": "ICU Medical, Inc.",
+   "sector": "Health Care",
+   "score": 73.3,
+   "factors": {
+    "trend": 77,
+    "pullback": 74,
+    "flow": 80,
+    "breakout": 59
+   },
+   "signalClose": 165.81
+  }
+ ],
+ "setups": [
+  {
+   "rank": 1,
+   "symbol": "DOCU",
+   "name": "Docusign, Inc.",
+   "sector": "Information Technology",
+   "score": 49,
+   "factors": {
+    "chart": 89,
+    "story": 0,
+    "type": "breakout",
+    "stage": "POST_BREAKOUT"
+   },
+   "signalClose": 87.96
+  }
+ ],
+ "pullback": [
+  {
+   "rank": 1,
+   "symbol": "GNK",
+   "name": "Genco Shipping & Trading Limited",
+   "sector": "Industrials",
+   "score": 62,
+   "factors": {
+    "chart": 67,
+    "story": 55,
+    "type": "pullback",
+    "stage": "BOUNCE"
+   },
+   "signalClose": 24.32
+  },
+  {
+   "rank": 2,
+   "symbol": "PRCH",
+   "name": "Porch Group, Inc.",
+   "sector": "Financials",
+   "score": 62,
+   "factors": {
+    "chart": 68,
+    "story": 55,
+    "type": "pullback",
+    "stage": "AT_SUPPORT"
+   },
+   "signalClose": 21.7
+  },
+  {
+   "rank": 3,
+   "symbol": "U",
+   "name": "Unity Software Inc.",
+   "sector": "Information Technology",
+   "score": 59,
+   "factors": {
+    "chart": 63,
+    "story": 55,
+    "type": "pullback",
+    "stage": "AT_SUPPORT"
+   },
+   "signalClose": 50.45
+  },
+  {
+   "rank": 4,
+   "symbol": "MET",
+   "name": "MetLife, Inc.",
+   "sector": "Financials",
+   "score": 57,
+   "factors": {
+    "chart": 70,
+    "story": 42,
+    "type": "pullback",
+    "stage": "AT_SUPPORT"
+   },
+   "signalClose": 98.98
+  },
+  {
+   "rank": 5,
+   "symbol": "TBI",
+   "name": "TrueBlue Inc",
+   "sector": "Industrials",
+   "score": 57,
+   "factors": {
+    "chart": 58,
+    "story": 55,
+    "type": "pullback",
+    "stage": "AT_SUPPORT"
+   },
+   "signalClose": 11.63
+  },
+  {
+   "rank": 6,
+   "symbol": "AAMI",
+   "name": "Acadian Asset Management Inc.",
+   "sector": "Financials",
+   "score": 56,
+   "factors": {
+    "chart": 67,
+    "story": 42,
+    "type": "pullback",
+    "stage": "BOUNCE"
+   },
+   "signalClose": 88.91
+  },
+  {
+   "rank": 7,
+   "symbol": "UFPT",
+   "name": "UFP Technologies Inc",
+   "sector": "Health Care",
+   "score": 56,
+   "factors": {
+    "chart": 78,
+    "story": 30,
+    "type": "pullback",
+    "stage": "AT_SUPPORT"
+   },
+   "signalClose": 299.87
+  },
+  {
+   "rank": 8,
+   "symbol": "EVTC",
+   "name": "Evertec Inc",
+   "sector": "Financials",
+   "score": 54,
+   "factors": {
+    "chart": 73,
+    "story": 30,
+    "type": "pullback",
+    "stage": "AT_SUPPORT"
+   },
+   "signalClose": 31.25
+  },
+  {
+   "rank": 9,
+   "symbol": "RYZ",
+   "name": "Ryerson Holding Corporation",
+   "sector": "Materials",
+   "score": 54,
+   "factors": {
+    "chart": 53,
+    "story": 55,
+    "type": "pullback",
+    "stage": "AT_SUPPORT"
+   },
+   "signalClose": 28.85
+  },
+  {
+   "rank": 10,
+   "symbol": "AMP",
+   "name": "Ameriprise Financial Inc",
+   "sector": "Financials",
+   "score": 53,
+   "factors": {
+    "chart": 71,
+    "story": 30,
+    "type": "pullback",
+    "stage": "AT_SUPPORT"
+   },
+   "signalClose": 492.94
+  },
+  {
+   "rank": 11,
+   "symbol": "LTC",
+   "name": "LTC Properties, Inc.",
+   "sector": "Real Estate",
+   "score": 53,
+   "factors": {
+    "chart": 75,
+    "story": 25,
+    "type": "pullback",
+    "stage": "BOUNCE"
+   },
+   "signalClose": 43.57
+  },
+  {
+   "rank": 12,
+   "symbol": "BALL",
+   "name": "Ball Corp",
+   "sector": "Materials",
+   "score": 52,
+   "factors": {
+    "chart": 70,
+    "story": 30,
+    "type": "pullback",
+    "stage": "AT_SUPPORT"
+   },
+   "signalClose": 66.59
+  },
+  {
+   "rank": 13,
+   "symbol": "GRNT",
+   "name": "Granite Ridge Resources, Inc.",
+   "sector": "Energy",
+   "score": 52,
+   "factors": {
+    "chart": 70,
+    "story": 30,
+    "type": "pullback",
+    "stage": "AT_SUPPORT"
+   },
+   "signalClose": 5.36
+  },
+  {
+   "rank": 14,
+   "symbol": "TTE",
+   "name": "TotalEnergies SE",
+   "sector": "Energy",
+   "score": 52,
+   "factors": {
+    "chart": 87,
+    "story": 10,
+    "type": "pullback",
+    "stage": "BOUNCE"
+   },
+   "signalClose": 88.32
+  },
+  {
+   "rank": 15,
+   "symbol": "BIO",
+   "name": "Bio-Rad Laboratories, Inc.",
+   "sector": "Health Care",
+   "score": 51,
+   "factors": {
+    "chart": 72,
+    "story": 25,
+    "type": "pullback",
+    "stage": "BOUNCE"
+   },
+   "signalClose": 368.63
+  },
+  {
+   "rank": 16,
+   "symbol": "CNMD",
+   "name": "Conmed Corp",
+   "sector": "Health Care",
+   "score": 51,
+   "factors": {
+    "chart": 82,
+    "story": 12,
+    "type": "pullback",
+    "stage": "BOUNCE"
+   },
+   "signalClose": 47.11
+  },
+  {
+   "rank": 17,
+   "symbol": "DFIN",
+   "name": "Donnelley Financial Solutions, Inc.",
+   "sector": "Financials",
+   "score": 51,
+   "factors": {
+    "chart": 73,
+    "story": 25,
+    "type": "pullback",
+    "stage": "AT_SUPPORT"
+   },
+   "signalClose": 64.18
+  },
+  {
+   "rank": 18,
+   "symbol": "EVER",
+   "name": "EverQuote, Inc.",
+   "sector": "Communication Services",
+   "score": 51,
+   "factors": {
+    "chart": 68,
+    "story": 30,
+    "type": "pullback",
+    "stage": "AT_SUPPORT"
+   },
+   "signalClose": 28.79
+  },
+  {
+   "rank": 19,
+   "symbol": "HELE",
+   "name": "Helen of Troy Ltd",
+   "sector": "Consumer Discretionary",
+   "score": 51,
+   "factors": {
+    "chart": 73,
+    "story": 25,
+    "type": "pullback",
+    "stage": "AT_SUPPORT"
+   },
+   "signalClose": 35
+  },
+  {
+   "rank": 20,
+   "symbol": "HIPO",
+   "name": "Hippo Holdings Inc.",
+   "sector": "Financials",
+   "score": 51,
+   "factors": {
+    "chart": 68,
+    "story": 30,
+    "type": "pullback",
+    "stage": "AT_SUPPORT"
+   },
+   "signalClose": 36.78
+  }
+ ],
+ "bottom": [
+  {
+   "rank": 1,
+   "symbol": "SFD",
+   "name": "Smithfield Foods, Inc.",
+   "sector": "Consumer Staples",
+   "score": 41,
+   "factors": {
+    "chart": 74,
+    "story": 0,
+    "type": "weekly_bottom",
+    "stage": "TURNING"
+   },
+   "signalClose": 19.11
+  }
+ ]
+}

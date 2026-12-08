@@ -106,5 +106,23 @@
   "sector": "Industrials",
   "pts": 4,
   "close": 170.02
+ },
+ {
+  "id": "2026-12-07:XLI",
+  "week": "2026-12-07",
+  "recordedAsOf": "2026-12-07",
+  "etf": "XLI",
+  "sector": "Industrials",
+  "pts": 4,
+  "close": 166.91
+ },
+ {
+  "id": "2026-12-07:XLU",
+  "week": "2026-12-07",
+  "recordedAsOf": "2026-12-07",
+  "etf": "XLU",
+  "sector": "Utilities",
+  "pts": 4,
+  "close": 44.16
  }
 ]
