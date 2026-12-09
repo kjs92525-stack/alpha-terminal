@@ -26008,5 +26008,23 @@
    "improving": true
   },
   "recordedAt": "2026-12-08T07:55:20.286Z"
+ },
+ {
+  "id": "2026-12-02:VLGEA",
+  "symbol": "VLGEA",
+  "filed": "2026-12-02",
+  "recordedAsOf": "2026-12-08",
+  "close": 34.54,
+  "posIn52w": 0.21925210064030853,
+  "story": {
+   "known": true,
+   "filed": "2026-12-02",
+   "revYoY": 0.012492426101927023,
+   "prevYoY": 0.016498964437344332,
+   "revAccel": false,
+   "niImproved": false,
+   "improving": false
+  },
+  "recordedAt": "2026-12-09T06:23:28.128Z"
  }
 ]
