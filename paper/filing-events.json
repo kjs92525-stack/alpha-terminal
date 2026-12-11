@@ -26152,5 +26152,383 @@
    "improving": false
   },
   "recordedAt": "2026-12-10T10:27:56.777Z"
+ },
+ {
+  "id": "2026-12-08:ASO",
+  "symbol": "ASO",
+  "filed": "2026-12-08",
+  "recordedAsOf": "2026-12-10",
+  "close": 59.4,
+  "posIn52w": 0.5448471470246676,
+  "story": {
+   "known": true,
+   "filed": "2026-12-08",
+   "revYoY": 0.04406317866292797,
+   "prevYoY": 0.029657377809503283,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-11T11:21:40.417Z"
+ },
+ {
+  "id": "2026-12-09:AVAV",
+  "symbol": "AVAV",
+  "filed": "2026-12-09",
+  "recordedAsOf": "2026-12-10",
+  "close": 139.84,
+  "posIn52w": 0.1715357192462614,
+  "story": {
+   "known": true,
+   "filed": "2026-12-09",
+   "revYoY": 0.16287978192961816,
+   "prevYoY": 0.05677449436521842,
+   "revAccel": true,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-11T11:21:40.417Z"
+ },
+ {
+  "id": "2026-12-09:BNED",
+  "symbol": "BNED",
+  "filed": "2026-12-09",
+  "recordedAsOf": "2026-12-10",
+  "close": 15.6,
+  "posIn52w": 0.8958776030599235,
+  "story": {
+   "known": true,
+   "filed": "2026-12-09",
+   "revYoY": 0.035209984436929354,
+   "prevYoY": 0.009774636277760207,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-11T11:21:40.419Z"
+ },
+ {
+  "id": "2026-12-08:BRC",
+  "symbol": "BRC",
+  "filed": "2026-12-08",
+  "recordedAsOf": "2026-12-10",
+  "close": 76.81,
+  "posIn52w": 0.23063563737408832,
+  "story": {
+   "known": true,
+   "filed": "2026-12-08",
+   "revYoY": 0.792386629721654,
+   "prevYoY": 0.09975206091498334,
+   "revAccel": true,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-11T11:21:40.420Z"
+ },
+ {
+  "id": "2026-12-08:BRZE",
+  "symbol": "BRZE",
+  "filed": "2026-12-08",
+  "recordedAsOf": "2026-12-10",
+  "close": 46.53,
+  "posIn52w": 0.9911251980982567,
+  "story": {
+   "known": true,
+   "filed": "2026-12-08",
+   "revYoY": 0.24042925561459216,
+   "prevYoY": 0.2616108955033285,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-11T11:21:40.420Z"
+ },
+ {
+  "id": "2026-12-08:CASY",
+  "symbol": "CASY",
+  "filed": "2026-12-08",
+  "recordedAsOf": "2026-12-10",
+  "close": 741.32,
+  "posIn52w": 0.5355232426730958,
+  "story": {
+   "known": true,
+   "filed": "2026-12-08",
+   "revYoY": 0.3046971605500475,
+   "prevYoY": 0.24331162885205648,
+   "revAccel": true,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-11T11:21:40.421Z"
+ },
+ {
+  "id": "2026-12-08:CNM",
+  "symbol": "CNM",
+  "filed": "2026-12-08",
+  "recordedAsOf": "2026-12-10",
+  "close": 38.14,
+  "posIn52w": 0.014891074968070874,
+  "story": {
+   "known": true,
+   "filed": "2026-12-08",
+   "revYoY": 0.030552861299709022,
+   "prevYoY": 0.024844720496894457,
+   "revAccel": false,
+   "niImproved": false,
+   "improving": false
+  },
+  "recordedAt": "2026-12-11T11:21:40.423Z"
+ },
+ {
+  "id": "2026-12-10:GIII",
+  "symbol": "GIII",
+  "filed": "2026-12-10",
+  "recordedAsOf": "2026-12-10",
+  "close": 28.8,
+  "posIn52w": 0.3404907975460124,
+  "story": {
+   "known": true,
+   "filed": "2026-12-10",
+   "revYoY": -0.0567076889775846,
+   "prevYoY": -0.09648831012969905,
+   "revAccel": false,
+   "niImproved": false,
+   "improving": false
+  },
+  "recordedAt": "2026-12-11T11:21:40.430Z"
+ },
+ {
+  "id": "2026-12-09:JILL",
+  "symbol": "JILL",
+  "filed": "2026-12-09",
+  "recordedAsOf": "2026-12-10",
+  "close": 11.96,
+  "posIn52w": 0.11606843341160686,
+  "story": {
+   "known": true,
+   "filed": "2026-12-09",
+   "revYoY": 0.003029336734693855,
+   "prevYoY": 0.005467994051445935,
+   "revAccel": false,
+   "niImproved": false,
+   "improving": false
+  },
+  "recordedAt": "2026-12-11T11:21:40.434Z"
+ },
+ {
+  "id": "2026-12-09:KFY",
+  "symbol": "KFY",
+  "filed": "2026-12-09",
+  "recordedAsOf": "2026-12-10",
+  "close": 67.09,
+  "posIn52w": 0.3248038212214263,
+  "story": {
+   "known": true,
+   "filed": "2026-12-09",
+   "revYoY": 0.23966018087147156,
+   "prevYoY": 0.06858986811414547,
+   "revAccel": true,
+   "niImproved": false,
+   "improving": true
+  },
+  "recordedAt": "2026-12-11T11:21:40.434Z"
+ },
+ {
+  "id": "2026-12-10:LOVE",
+  "symbol": "LOVE",
+  "filed": "2026-12-10",
+  "recordedAsOf": "2026-12-10",
+  "close": 5.83,
+  "posIn52w": 0.003713330857779415,
+  "story": {
+   "known": true,
+   "filed": "2026-12-10",
+   "revYoY": -0.12450887684296041,
+   "prevYoY": 0.0044539961377936255,
+   "revAccel": false,
+   "niImproved": false,
+   "improving": false
+  },
+  "recordedAt": "2026-12-11T11:21:40.436Z"
+ },
+ {
+  "id": "2026-12-08:MAMA",
+  "symbol": "MAMA",
+  "filed": "2026-12-08",
+  "recordedAsOf": "2026-12-10",
+  "close": 8.47,
+  "posIn52w": 0.05433962264150948,
+  "story": {
+   "known": true,
+   "filed": "2026-12-08",
+   "revYoY": 0.13996488184645317,
+   "prevYoY": 0.5504928557225237,
+   "revAccel": false,
+   "niImproved": false,
+   "improving": false
+  },
+  "recordedAt": "2026-12-11T11:21:40.437Z"
+ },
+ {
+  "id": "2026-12-08:OLLI",
+  "symbol": "OLLI",
+  "filed": "2026-12-08",
+  "recordedAsOf": "2026-12-10",
+  "close": 95.2,
+  "posIn52w": 0.5750288255641576,
+  "story": {
+   "known": true,
+   "filed": "2026-12-08",
+   "revYoY": 0.10843699429124598,
+   "prevYoY": 0.09086668354042926,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-11T11:21:40.440Z"
+ },
+ {
+  "id": "2026-12-10:OXM",
+  "symbol": "OXM",
+  "filed": "2026-12-10",
+  "recordedAsOf": "2026-12-10",
+  "close": 22.99,
+  "posIn52w": 0.15941035310250254,
+  "story": {
+   "known": true,
+   "filed": "2026-12-10",
+   "revYoY": -0.04410042167733874,
+   "prevYoY": -0.021746625887092197,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-11T11:21:40.441Z"
+ },
+ {
+  "id": "2026-12-10:PL",
+  "symbol": "PL",
+  "filed": "2026-12-10",
+  "recordedAsOf": "2026-12-10",
+  "close": 12.36,
+  "posIn52w": 0.06302021403091555,
+  "story": {
+   "known": true,
+   "filed": "2026-12-10",
+   "revYoY": 0.31771974302803563,
+   "prevYoY": 0.5813915460714578,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-11T11:21:40.443Z"
+ },
+ {
+  "id": "2026-12-09:SAIL",
+  "symbol": "SAIL",
+  "filed": "2026-12-09",
+  "recordedAsOf": "2026-12-10",
+  "close": 23.38,
+  "posIn52w": 0.7448747152619589,
+  "story": {
+   "known": true,
+   "filed": "2026-12-09",
+   "revYoY": 0.16532478311142018,
+   "prevYoY": 0.16815769465007802,
+   "revAccel": false,
+   "niImproved": false,
+   "improving": false
+  },
+  "recordedAt": "2026-12-11T11:21:40.449Z"
+ },
+ {
+  "id": "2026-12-10:SFIX",
+  "symbol": "SFIX",
+  "filed": "2026-12-10",
+  "recordedAsOf": "2026-12-10",
+  "close": 2.22,
+  "posIn52w": 0.03292181069958851,
+  "story": {
+   "known": true,
+   "filed": "2026-12-10",
+   "revYoY": -0.03717040748026312,
+   "prevYoY": 0.04238385487120344,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-11T11:21:40.449Z"
+ },
+ {
+  "id": "2026-12-08:UNFI",
+  "symbol": "UNFI",
+  "filed": "2026-12-08",
+  "recordedAsOf": "2026-12-10",
+  "close": 56.28,
+  "posIn52w": 0.945054945054945,
+  "story": {
+   "known": true,
+   "filed": "2026-12-08",
+   "revYoY": -0.008035714285714257,
+   "prevYoY": -0.007016632016632052,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-11T11:21:40.453Z"
+ },
+ {
+  "id": "2026-12-10:VRA",
+  "symbol": "VRA",
+  "filed": "2026-12-10",
+  "recordedAsOf": "2026-12-10",
+  "close": 6.11,
+  "posIn52w": 0.6771879483500719,
+  "story": {
+   "known": true,
+   "filed": "2026-12-10",
+   "revYoY": 0.05275247779223502,
+   "prevYoY": 0.011163171413248962,
+   "revAccel": true,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-11T11:21:40.454Z"
+ },
+ {
+  "id": "2026-12-09:WLY",
+  "symbol": "WLY",
+  "filed": "2026-12-09",
+  "recordedAsOf": "2026-12-10",
+  "close": 47.75,
+  "posIn52w": 0.6833845104060048,
+  "story": {
+   "known": true,
+   "filed": "2026-12-09",
+   "revYoY": 0.08475142916080824,
+   "prevYoY": -0.026307963709677473,
+   "revAccel": true,
+   "niImproved": false,
+   "improving": true
+  },
+  "recordedAt": "2026-12-11T11:21:40.455Z"
+ },
+ {
+  "id": "2026-12-08:YEXT",
+  "symbol": "YEXT",
+  "filed": "2026-12-08",
+  "recordedAsOf": "2026-12-10",
+  "close": 7.5,
+  "posIn52w": 0.6716891356066613,
+  "story": {
+   "known": true,
+   "filed": "2026-12-08",
+   "revYoY": -0.0019732495223129254,
+   "prevYoY": -0.017613666507507064,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-11T11:21:40.456Z"
  }
 ]
