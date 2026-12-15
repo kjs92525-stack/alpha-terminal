@@ -26926,5 +26926,113 @@
    "improving": true
   },
   "recordedAt": "2026-12-12T11:55:28.191Z"
+ },
+ {
+  "id": "2026-12-11:CIEN",
+  "symbol": "CIEN",
+  "filed": "2026-12-11",
+  "recordedAsOf": "2026-12-14",
+  "close": 249.96,
+  "posIn52w": 0.11073633005208697,
+  "story": {
+   "known": true,
+   "filed": "2026-12-11",
+   "revYoY": 0.329587480325211,
+   "prevYoY": 0.3704687198874843,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-15T16:17:35.254Z"
+ },
+ {
+  "id": "2026-12-14:ESOA",
+  "symbol": "ESOA",
+  "filed": "2026-12-14",
+  "recordedAsOf": "2026-12-14",
+  "close": 8.07,
+  "posIn52w": 0.026651216685979154,
+  "story": {
+   "known": true,
+   "filed": "2026-12-14",
+   "revYoY": -0.045949321593272696,
+   "prevYoY": 0.2548642764490523,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-15T16:17:35.258Z"
+ },
+ {
+  "id": "2026-12-11:HOFT",
+  "symbol": "HOFT",
+  "filed": "2026-12-11",
+  "recordedAsOf": "2026-12-14",
+  "close": 12.715,
+  "posIn52w": 0.3436754176610978,
+  "story": {
+   "known": true,
+   "filed": "2026-12-11",
+   "revYoY": 0.49315664194818276,
+   "prevYoY": -0.23005757830284002,
+   "revAccel": true,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-15T16:17:35.261Z"
+ },
+ {
+  "id": "2026-12-14:HPE",
+  "symbol": "HPE",
+  "filed": "2026-12-14",
+  "recordedAsOf": "2026-12-14",
+  "close": 41.45,
+  "posIn52w": 0.4076279069767442,
+  "story": {
+   "known": true,
+   "filed": "2026-12-14",
+   "revYoY": 0.5212025316455695,
+   "prevYoY": 0.34433012748825775,
+   "revAccel": true,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-15T16:17:35.261Z"
+ },
+ {
+  "id": "2026-12-11:NX",
+  "symbol": "NX",
+  "filed": "2026-12-11",
+  "recordedAsOf": "2026-12-14",
+  "close": 14.7,
+  "posIn52w": 0.033295063145809316,
+  "story": {
+   "known": true,
+   "filed": "2026-12-11",
+   "revYoY": 0.04628189267647387,
+   "prevYoY": 0.013269449374385456,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-15T16:17:35.269Z"
+ },
+ {
+  "id": "2026-12-14:PLAY",
+  "symbol": "PLAY",
+  "filed": "2026-12-14",
+  "recordedAsOf": "2026-12-14",
+  "close": 5.1,
+  "posIn52w": 0.012489108335753693,
+  "story": {
+   "known": true,
+   "filed": "2026-12-14",
+   "revYoY": -0.0051316376617581705,
+   "prevYoY": -0.02368562713080924,
+   "revAccel": false,
+   "niImproved": false,
+   "improving": false
+  },
+  "recordedAt": "2026-12-15T16:17:35.272Z"
  }
 ]

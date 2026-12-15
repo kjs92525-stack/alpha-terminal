@@ -124,5 +124,14 @@
   "sector": "Utilities",
   "pts": 4,
   "close": 44.16
+ },
+ {
+  "id": "2026-12-14:XLU",
+  "week": "2026-12-14",
+  "recordedAsOf": "2026-12-14",
+  "etf": "XLU",
+  "sector": "Utilities",
+  "pts": 4,
+  "close": 42.15
  }
 ]
