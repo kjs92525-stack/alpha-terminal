@@ -27034,5 +27034,23 @@
    "improving": false
   },
   "recordedAt": "2026-12-15T16:17:35.272Z"
+ },
+ {
+  "id": "2026-12-09:SPWH",
+  "symbol": "SPWH",
+  "filed": "2026-12-09",
+  "recordedAsOf": "2026-12-15",
+  "close": 2.68,
+  "posIn52w": 0.904109589041096,
+  "story": {
+   "known": true,
+   "filed": "2026-12-09",
+   "revYoY": -0.012658342463396699,
+   "prevYoY": 0.005729859577610075,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-16T09:57:34.301Z"
  }
 ]
