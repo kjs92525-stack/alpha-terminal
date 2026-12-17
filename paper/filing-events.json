@@ -27052,5 +27052,23 @@
    "improving": true
   },
   "recordedAt": "2026-12-16T09:57:34.301Z"
+ },
+ {
+  "id": "2026-12-09:SKIL",
+  "symbol": "SKIL",
+  "filed": "2026-12-09",
+  "recordedAsOf": "2026-12-16",
+  "close": 3.65,
+  "posIn52w": 0.24209378407851687,
+  "story": {
+   "known": true,
+   "filed": "2026-12-09",
+   "revYoY": -0.2506240406828013,
+   "prevYoY": -0.23733523776994614,
+   "revAccel": false,
+   "niImproved": false,
+   "improving": false
+  },
+  "recordedAt": "2026-12-17T02:01:45.169Z"
  }
 ]
