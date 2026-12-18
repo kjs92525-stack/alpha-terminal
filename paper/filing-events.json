@@ -27070,5 +27070,95 @@
    "improving": false
   },
   "recordedAt": "2026-12-17T02:01:45.169Z"
+ },
+ {
+  "id": "2026-12-16:AVGO",
+  "symbol": "AVGO",
+  "filed": "2026-12-16",
+  "recordedAsOf": "2026-12-17",
+  "close": 389.05,
+  "posIn52w": 0.5157440089169608,
+  "story": {
+   "known": true,
+   "filed": "2026-12-16",
+   "revYoY": 0.9673605328892589,
+   "prevYoY": 0.8550025075225678,
+   "revAccel": true,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-18T01:29:59.901Z"
+ },
+ {
+  "id": "2026-12-16:COST",
+  "symbol": "COST",
+  "filed": "2026-12-16",
+  "recordedAsOf": "2026-12-17",
+  "close": 1019.7,
+  "posIn52w": 0.6704158600894466,
+  "story": {
+   "known": true,
+   "filed": "2026-12-16",
+   "revYoY": 0.12569272141084875,
+   "prevYoY": 0.11104275964529453,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-18T01:29:59.905Z"
+ },
+ {
+  "id": "2026-12-15:FEIM",
+  "symbol": "FEIM",
+  "filed": "2026-12-15",
+  "recordedAsOf": "2026-12-17",
+  "close": 95.67,
+  "posIn52w": 0.9644396570325756,
+  "story": {
+   "known": true,
+   "filed": "2026-12-15",
+   "revYoY": 0.3484556548140363,
+   "prevYoY": 0.6978714161598609,
+   "revAccel": false,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-18T01:29:59.908Z"
+ },
+ {
+  "id": "2026-12-14:GENC",
+  "symbol": "GENC",
+  "filed": "2026-12-14",
+  "recordedAsOf": "2026-12-17",
+  "close": 19.82,
+  "posIn52w": 0.9099756690997569,
+  "story": {
+   "known": true,
+   "filed": "2026-12-14",
+   "revYoY": 0.48866231214486744,
+   "prevYoY": 0.25264952197435697,
+   "revAccel": true,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-18T01:29:59.909Z"
+ },
+ {
+  "id": "2026-12-15:VNCE",
+  "symbol": "VNCE",
+  "filed": "2026-12-15",
+  "recordedAsOf": "2026-12-17",
+  "close": 7.05,
+  "posIn52w": 0.4267782426778242,
+  "story": {
+   "known": true,
+   "filed": "2026-12-15",
+   "revYoY": 0.15303197612950226,
+   "prevYoY": 0.1166969320462583,
+   "revAccel": true,
+   "niImproved": true,
+   "improving": true
+  },
+  "recordedAt": "2026-12-18T01:29:59.925Z"
  }
 ]
